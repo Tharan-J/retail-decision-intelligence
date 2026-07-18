@@ -1,0 +1,31 @@
+# ── Detector ─────────────────────────────────────────────────────────────────
+detector:
+  model: "yolo11n.pt"       # pretrained YOLO11n — never fine-tuned
+  confidence: 0.35          # minimum detection confidence
+  iou_threshold: 0.45       # NMS IoU threshold
+  device: "cpu"             # cpu | cuda | mps
+
+# ── COCO class index ──────────────────────────────────────────────────────────
+classes:
+  person: 0
+
+# ── ByteTrack Tracker ─────────────────────────────────────────────────────────
+tracker:
+  track_activation_threshold: 0.25   # minimum detection score to initialise track
+  lost_track_buffer: 30              # frames to keep a lost track alive (≈ 2 s at 15 FPS)
+  minimum_matching_threshold: 0.8    # IoU threshold for track-detection assignment
+  frame_rate: 15                     # expected camera FPS
+
+# ── MediaPipe Pose ────────────────────────────────────────────────────────────
+pose:
+  model_complexity: 1        # 0=lite  1=full  2=heavy
+  min_detection_confidence: 0.5
+  min_tracking_confidence: 0.5
+  static_image_mode: false   # video mode: track across frames
+
+# ── Pipeline ──────────────────────────────────────────────────────────────────
+pipeline:
+  resize_width: 1280         # frame is downscaled for detection / pose (speed)
+  resize_height: 720
+  skip_frames: 0             # process every Nth frame (0 = no skipping)
+  output_dir: "outputs"

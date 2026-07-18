@@ -1,0 +1,36 @@
+# ── Core Vision & Detection ────────────────────────────────────────────────────
+ultralytics>=8.3.0          # YOLO11 person detection
+opencv-python>=4.10.0       # Frame I/O, polygon tests, dense optical flow
+mediapipe==0.10.14          # Pose estimation
+
+# ── Tracking ──────────────────────────────────────────────────────────────────
+supervision>=0.23.0         # ByteTrack binding + detection utilities
+
+# ── Numerical / Data ──────────────────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+
+# ── Classical ML ──────────────────────────────────────────────────────────────
+scikit-learn>=1.5.0
+xgboost>=2.1.0
+joblib>=1.4.0
+
+# ── Deep Learning ─────────────────────────────────────────────────────────────
+torch>=2.3.0
+torchvision>=0.18.0
+
+# ── Config ────────────────────────────────────────────────────────────────────
+pyyaml>=6.0.1
+
+# ── CLI / Logging / Progress ──────────────────────────────────────────────────
+rich>=13.7.0
+tqdm>=4.66.0
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# ── Notebooks ─────────────────────────────────────────────────────────────────
+jupyter>=1.0.0
+ipykernel>=6.29.0

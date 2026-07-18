@@ -1,0 +1,10 @@
+                     precision    recall  f1-score   support
+
+            Viewing       1.00      1.00      1.00         1
+           Touching       1.00      1.00      1.00         1
+  Picking & Putting       0.50      1.00      0.67         1
+Picking & Returning       0.00      0.00      0.00         1
+
+           accuracy                           0.75         4
+          macro avg       0.62      0.75      0.67         4
+       weighted avg       0.62      0.75      0.67         4

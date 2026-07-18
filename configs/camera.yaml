@@ -1,0 +1,42 @@
+# ── Camera Intrinsics ─────────────────────────────────────────────────────────
+frame:
+  width: 3840
+  height: 2160
+
+# ── Shelf Definitions ────────────────────────────────────────────────────────
+# Each shelf is defined by:
+#   polygon         — outer boundary in native pixel space (before any resize)
+#   rows / cols     — grid dimensions
+#   row_boundaries  — (rows + 1) pixel-Y thresholds, top-to-bottom
+#   col_boundaries  — (cols + 1) pixel-X thresholds, left-to-right
+#
+# Update these values after physical measurement against the actual CCTV frame.
+# The pipeline uses cv2.pointPolygonTest for containment, then binary search
+# through the boundary arrays to resolve (row, col).
+# ─────────────────────────────────────────────────────────────────────────────
+shelves:
+  - id: 0
+    name: "Shelf_A"
+    polygon:
+      - [900,  350]
+      - [3100, 350]
+      - [3100, 1850]
+      - [900,  1850]
+    rows: 3
+    cols: 5
+    # 3 rows → 4 Y boundaries (pixels, top-to-bottom)
+    row_boundaries: [350, 717, 1083, 1450]
+    # 5 cols → 6 X boundaries (pixels, left-to-right)
+    col_boundaries: [900, 1340, 1780, 2220, 2660, 3100]
+
+  - id: 1
+    name: "Shelf_B"
+    polygon:
+      - [900,  1900]
+      - [3100, 1900]
+      - [3100, 2100]
+      - [900,  2100]
+    rows: 1
+    cols: 5
+    row_boundaries: [1900, 2100]
+    col_boundaries: [900, 1340, 1780, 2220, 2660, 3100]

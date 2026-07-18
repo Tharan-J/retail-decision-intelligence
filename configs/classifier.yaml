@@ -1,0 +1,74 @@
+# ── Label Mapping ─────────────────────────────────────────────────────────────
+# Maps dataset folder name → canonical action label
+labels:
+  Viewing:        "Viewing"
+  Touching:       "Touching"
+  Picking&Putting: "Picking & Putting"
+  Returning:      "Picking & Returning"
+
+# Maps canonical label → integer class index (used by all classifiers)
+label_to_idx:
+  "Viewing":           0
+  "Touching":          1
+  "Picking & Putting": 2
+  "Picking & Returning": 3
+
+# ── Feature Schema ────────────────────────────────────────────────────────────
+features:
+  count: 11
+  names:
+    - left_wrist_x
+    - left_wrist_y
+    - right_wrist_x
+    - right_wrist_y
+    - body_center_x
+    - body_center_y
+    - shelf_id
+    - shelf_row
+    - shelf_col
+    - hand_velocity
+    - hand_acceleration
+
+# ── Sequence / Windowing ──────────────────────────────────────────────────────
+sequence:
+  window_length: 30     # frames per window (≈ 2 s at 15 FPS)
+  stride: 15            # step between overlapping windows
+  pad_value: 0.0        # value used to zero-pad short sequences
+
+# ── SVM Hyperparameter Grid ───────────────────────────────────────────────────
+svm:
+  C:      [0.1, 1.0, 10.0, 100.0]
+  kernel: ["rbf", "linear", "poly"]
+  gamma:  ["scale", "auto"]
+  cv_folds: 5
+
+# ── XGBoost Hyperparameter Search ────────────────────────────────────────────
+xgboost:
+  n_estimators:   [100, 200, 300]
+  max_depth:      [3, 5, 7]
+  learning_rate:  [0.01, 0.05, 0.1]
+  subsample:      [0.6, 0.8, 1.0]
+  colsample_bytree: [0.6, 0.8, 1.0]
+  n_iter: 20            # random search iterations
+  cv_folds: 5
+
+# ── GRU Architecture & Training ───────────────────────────────────────────────
+gru:
+  input_size:  11        # must match features.count
+  hidden_size: 128
+  num_layers:  2
+  dropout:     0.3
+  num_classes: 4         # must match len(label_to_idx)
+  batch_size:  32
+  learning_rate: 0.001
+  weight_decay:  1.0e-4
+  max_epochs:  100
+  patience:    10        # early stopping patience (epochs)
+  grad_clip:   1.0       # gradient clipping max norm
+
+# ── Paths ─────────────────────────────────────────────────────────────────────
+paths:
+  features_dir:  "outputs/features"
+  models_dir:    "outputs/models"
+  metrics_dir:   "outputs/metrics"
+  plots_dir:     "outputs/plots"
