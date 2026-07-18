@@ -1,0 +1,39 @@
+{
+  "session_id": "demo_hesitated",
+  "ordered_actions": [
+    "Picking & Putting",
+    "Picking & Returning",
+    "Viewing",
+    "Touching",
+    "Viewing",
+    "Picking & Putting",
+    "Touching",
+    "Viewing"
+  ],
+  "action_counts": {
+    "Viewing": 3,
+    "Touching": 2,
+    "Picking & Putting": 2,
+    "Picking & Returning": 1
+  },
+  "transition_counts": {
+    "Picking & Putting\u2192Picking & Returning": 1,
+    "Picking & Returning\u2192Viewing": 1,
+    "Viewing\u2192Touching": 1,
+    "Touching\u2192Viewing": 2,
+    "Viewing\u2192Picking & Putting": 1,
+    "Picking & Putting\u2192Touching": 1
+  },
+  "total_duration": 137.331,
+  "action_durations": {
+    "Viewing": 42.666,
+    "Touching": 16.866,
+    "Picking & Putting": 18.866,
+    "Picking & Returning": 58.933
+  },
+  "return_count": 1,
+  "touch_count": 2,
+  "reversal_count": 1,
+  "pre_purchase_time_ratio": 0.8228,
+  "hesitation_score": 0.4156
+}

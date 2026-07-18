@@ -1,0 +1,25 @@
+{
+  "ordered_sequence": [
+    "Picking & Returning",
+    "Viewing"
+  ],
+  "nodes": [
+    {
+      "action": "Picking & Returning",
+      "total_duration": 6.933,
+      "occurrences": 1
+    },
+    {
+      "action": "Viewing",
+      "total_duration": 77.267,
+      "occurrences": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": "Picking & Returning",
+      "to": "Viewing",
+      "count": 1
+    }
+  ]
+}

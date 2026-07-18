@@ -1,0 +1,33 @@
+{
+  "session_id": "Copy of Copy of Alif Store-Viewing-10",
+  "ordered_actions": [
+    "Picking & Putting",
+    "Picking & Returning",
+    "Picking & Putting",
+    "Picking & Returning",
+    "Picking & Putting",
+    "Picking & Returning"
+  ],
+  "action_counts": {
+    "Viewing": 0,
+    "Touching": 0,
+    "Picking & Putting": 3,
+    "Picking & Returning": 3
+  },
+  "transition_counts": {
+    "Picking & Putting\u2192Picking & Returning": 3,
+    "Picking & Returning\u2192Picking & Putting": 2
+  },
+  "total_duration": 39.865,
+  "action_durations": {
+    "Viewing": 0.0,
+    "Touching": 0.0,
+    "Picking & Putting": 25.799,
+    "Picking & Returning": 14.066
+  },
+  "return_count": 3,
+  "touch_count": 0,
+  "reversal_count": 0,
+  "pre_purchase_time_ratio": 0.6773,
+  "hesitation_score": 0.4677
+}

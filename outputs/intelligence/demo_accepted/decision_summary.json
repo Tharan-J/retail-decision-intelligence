@@ -1,0 +1,6 @@
+{
+  "session_id": "demo_accepted",
+  "decision": "ACCEPTED",
+  "confidence": 0.8142,
+  "reason": "Customer accepted the item with minimal hesitation (score: 0.19 < threshold: 0.60)."
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "action": "Viewing",
+    "start_frame": 0,
+    "end_frame": 149,
+    "start_time": 0.0,
+    "end_time": 9.933,
+    "window_count": 9,
+    "duration": 9.933
+  },
+  {
+    "action": "Picking & Putting",
+    "start_frame": 135,
+    "end_frame": 314,
+    "start_time": 9.0,
+    "end_time": 20.933,
+    "window_count": 11,
+    "duration": 11.933
+  },
+  {
+    "action": "Viewing",
+    "start_frame": 300,
+    "end_frame": 569,
+    "start_time": 20.0,
+    "end_time": 37.933,
+    "window_count": 17,
+    "duration": 17.933
+  },
+  {
+    "action": "Picking & Returning",
+    "start_frame": 555,
+    "end_frame": 719,
+    "start_time": 37.0,
+    "end_time": 47.933,
+    "window_count": 10,
+    "duration": 10.933
+  },
+  {
+    "action": "Picking & Putting",
+    "start_frame": 705,
+    "end_frame": 839,
+    "start_time": 47.0,
+    "end_time": 55.933,
+    "window_count": 8,
+    "duration": 8.933
+  },
+  {
+    "action": "Viewing",
+    "start_frame": 825,
+    "end_frame": 1274,
+    "start_time": 55.0,
+    "end_time": 84.933,
+    "window_count": 30,
+    "duration": 29.933
+  }
+]

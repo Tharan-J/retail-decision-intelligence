@@ -1,0 +1,597 @@
+[
+  {
+    "window_index": 0,
+    "start_frame": 0,
+    "end_frame": 29,
+    "start_time": 0.0,
+    "end_time": 1.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.5407,
+    "probabilities": {
+      "Viewing": 0.0087,
+      "Touching": 0.4466,
+      "Picking & Putting": 0.004,
+      "Picking & Returning": 0.5407
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 1,
+    "start_frame": 15,
+    "end_frame": 44,
+    "start_time": 1.0,
+    "end_time": 2.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 0.4417,
+    "probabilities": {
+      "Viewing": 0.0684,
+      "Touching": 0.2264,
+      "Picking & Putting": 0.4417,
+      "Picking & Returning": 0.2636
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 2,
+    "start_frame": 30,
+    "end_frame": 59,
+    "start_time": 2.0,
+    "end_time": 3.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 0.8593,
+    "probabilities": {
+      "Viewing": 0.0557,
+      "Touching": 0.0436,
+      "Picking & Putting": 0.8593,
+      "Picking & Returning": 0.0414
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 3,
+    "start_frame": 45,
+    "end_frame": 74,
+    "start_time": 3.0,
+    "end_time": 4.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.8945,
+    "probabilities": {
+      "Viewing": 0.0,
+      "Touching": 0.1055,
+      "Picking & Putting": 0.0,
+      "Picking & Returning": 0.8945
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 4,
+    "start_frame": 60,
+    "end_frame": 89,
+    "start_time": 4.0,
+    "end_time": 5.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.7,
+    "probabilities": {
+      "Viewing": 0.0846,
+      "Touching": 0.1755,
+      "Picking & Putting": 0.0399,
+      "Picking & Returning": 0.7
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 5,
+    "start_frame": 75,
+    "end_frame": 104,
+    "start_time": 5.0,
+    "end_time": 6.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 1.0,
+    "probabilities": {
+      "Viewing": 0.0,
+      "Touching": 0.0,
+      "Picking & Putting": 1.0,
+      "Picking & Returning": 0.0
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 6,
+    "start_frame": 90,
+    "end_frame": 119,
+    "start_time": 6.0,
+    "end_time": 7.933,
+    "predicted_action": "Touching",
+    "predicted_class_idx": 1,
+    "confidence": 0.5711,
+    "probabilities": {
+      "Viewing": 0.0062,
+      "Touching": 0.5711,
+      "Picking & Putting": 0.0163,
+      "Picking & Returning": 0.4064
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 7,
+    "start_frame": 105,
+    "end_frame": 134,
+    "start_time": 7.0,
+    "end_time": 8.933,
+    "predicted_action": "Touching",
+    "predicted_class_idx": 1,
+    "confidence": 0.5351,
+    "probabilities": {
+      "Viewing": 0.0089,
+      "Touching": 0.5351,
+      "Picking & Putting": 0.0199,
+      "Picking & Returning": 0.436
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 8,
+    "start_frame": 120,
+    "end_frame": 149,
+    "start_time": 8.0,
+    "end_time": 9.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 0.6302,
+    "probabilities": {
+      "Viewing": 0.0464,
+      "Touching": 0.1498,
+      "Picking & Putting": 0.6302,
+      "Picking & Returning": 0.1735
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 9,
+    "start_frame": 135,
+    "end_frame": 164,
+    "start_time": 9.0,
+    "end_time": 10.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.7694,
+    "probabilities": {
+      "Viewing": 0.0044,
+      "Touching": 0.2261,
+      "Picking & Putting": 0.0,
+      "Picking & Returning": 0.7694
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 10,
+    "start_frame": 150,
+    "end_frame": 179,
+    "start_time": 10.0,
+    "end_time": 11.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 0.9485,
+    "probabilities": {
+      "Viewing": 0.0179,
+      "Touching": 0.01,
+      "Picking & Putting": 0.9485,
+      "Picking & Returning": 0.0236
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 11,
+    "start_frame": 165,
+    "end_frame": 194,
+    "start_time": 11.0,
+    "end_time": 12.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 1.0,
+    "probabilities": {
+      "Viewing": 0.0,
+      "Touching": 0.0,
+      "Picking & Putting": 1.0,
+      "Picking & Returning": 0.0
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 12,
+    "start_frame": 180,
+    "end_frame": 209,
+    "start_time": 12.0,
+    "end_time": 13.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 0.561,
+    "probabilities": {
+      "Viewing": 0.0397,
+      "Touching": 0.1185,
+      "Picking & Putting": 0.561,
+      "Picking & Returning": 0.2809
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 13,
+    "start_frame": 195,
+    "end_frame": 224,
+    "start_time": 13.0,
+    "end_time": 14.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.9349,
+    "probabilities": {
+      "Viewing": 0.0081,
+      "Touching": 0.0569,
+      "Picking & Putting": 0.0,
+      "Picking & Returning": 0.9349
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 14,
+    "start_frame": 210,
+    "end_frame": 239,
+    "start_time": 14.0,
+    "end_time": 15.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.9047,
+    "probabilities": {
+      "Viewing": 0.0261,
+      "Touching": 0.0687,
+      "Picking & Putting": 0.0005,
+      "Picking & Returning": 0.9047
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 15,
+    "start_frame": 225,
+    "end_frame": 254,
+    "start_time": 15.0,
+    "end_time": 16.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.6654,
+    "probabilities": {
+      "Viewing": 0.0953,
+      "Touching": 0.1426,
+      "Picking & Putting": 0.0967,
+      "Picking & Returning": 0.6654
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 16,
+    "start_frame": 240,
+    "end_frame": 269,
+    "start_time": 16.0,
+    "end_time": 17.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.856,
+    "probabilities": {
+      "Viewing": 0.0285,
+      "Touching": 0.113,
+      "Picking & Putting": 0.0026,
+      "Picking & Returning": 0.856
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 17,
+    "start_frame": 255,
+    "end_frame": 284,
+    "start_time": 17.0,
+    "end_time": 18.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 1.0,
+    "probabilities": {
+      "Viewing": 0.0,
+      "Touching": 0.0,
+      "Picking & Putting": 1.0,
+      "Picking & Returning": 0.0
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 18,
+    "start_frame": 270,
+    "end_frame": 299,
+    "start_time": 18.0,
+    "end_time": 19.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 0.8806,
+    "probabilities": {
+      "Viewing": 0.0145,
+      "Touching": 0.0639,
+      "Picking & Putting": 0.8806,
+      "Picking & Returning": 0.041
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 19,
+    "start_frame": 285,
+    "end_frame": 314,
+    "start_time": 19.0,
+    "end_time": 20.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.9272,
+    "probabilities": {
+      "Viewing": 0.0,
+      "Touching": 0.0728,
+      "Picking & Putting": 0.0,
+      "Picking & Returning": 0.9272
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 20,
+    "start_frame": 300,
+    "end_frame": 329,
+    "start_time": 20.0,
+    "end_time": 21.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 0.9905,
+    "probabilities": {
+      "Viewing": 0.0079,
+      "Touching": 0.0006,
+      "Picking & Putting": 0.9905,
+      "Picking & Returning": 0.001
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 21,
+    "start_frame": 315,
+    "end_frame": 344,
+    "start_time": 21.0,
+    "end_time": 22.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 1.0,
+    "probabilities": {
+      "Viewing": 0.0,
+      "Touching": 0.0,
+      "Picking & Putting": 1.0,
+      "Picking & Returning": 0.0
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 22,
+    "start_frame": 330,
+    "end_frame": 359,
+    "start_time": 22.0,
+    "end_time": 23.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.3913,
+    "probabilities": {
+      "Viewing": 0.1408,
+      "Touching": 0.2298,
+      "Picking & Putting": 0.2381,
+      "Picking & Returning": 0.3913
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 23,
+    "start_frame": 345,
+    "end_frame": 374,
+    "start_time": 23.0,
+    "end_time": 24.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 1.0,
+    "probabilities": {
+      "Viewing": 0.0,
+      "Touching": 0.0,
+      "Picking & Putting": 1.0,
+      "Picking & Returning": 0.0
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 24,
+    "start_frame": 360,
+    "end_frame": 389,
+    "start_time": 24.0,
+    "end_time": 25.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.6249,
+    "probabilities": {
+      "Viewing": 0.0304,
+      "Touching": 0.3311,
+      "Picking & Putting": 0.0135,
+      "Picking & Returning": 0.6249
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 25,
+    "start_frame": 375,
+    "end_frame": 404,
+    "start_time": 25.0,
+    "end_time": 26.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.6291,
+    "probabilities": {
+      "Viewing": 0.0001,
+      "Touching": 0.3708,
+      "Picking & Putting": 0.0,
+      "Picking & Returning": 0.6291
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 26,
+    "start_frame": 390,
+    "end_frame": 419,
+    "start_time": 26.0,
+    "end_time": 27.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.5268,
+    "probabilities": {
+      "Viewing": 0.0098,
+      "Touching": 0.4624,
+      "Picking & Putting": 0.0009,
+      "Picking & Returning": 0.5268
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 27,
+    "start_frame": 405,
+    "end_frame": 434,
+    "start_time": 27.0,
+    "end_time": 28.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 1.0,
+    "probabilities": {
+      "Viewing": 0.0,
+      "Touching": 0.0,
+      "Picking & Putting": 1.0,
+      "Picking & Returning": 0.0
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 28,
+    "start_frame": 420,
+    "end_frame": 449,
+    "start_time": 28.0,
+    "end_time": 29.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 0.9981,
+    "probabilities": {
+      "Viewing": 0.0013,
+      "Touching": 0.0003,
+      "Picking & Putting": 0.9981,
+      "Picking & Returning": 0.0003
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 29,
+    "start_frame": 435,
+    "end_frame": 464,
+    "start_time": 29.0,
+    "end_time": 30.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 0.9979,
+    "probabilities": {
+      "Viewing": 0.0018,
+      "Touching": 0.0001,
+      "Picking & Putting": 0.9979,
+      "Picking & Returning": 0.0002
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 30,
+    "start_frame": 450,
+    "end_frame": 479,
+    "start_time": 30.0,
+    "end_time": 31.933,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 0.285,
+    "probabilities": {
+      "Viewing": 0.2618,
+      "Touching": 0.2123,
+      "Picking & Putting": 0.285,
+      "Picking & Returning": 0.2409
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 31,
+    "start_frame": 465,
+    "end_frame": 494,
+    "start_time": 31.0,
+    "end_time": 32.933,
+    "predicted_action": "Viewing",
+    "predicted_class_idx": 0,
+    "confidence": 0.4638,
+    "probabilities": {
+      "Viewing": 0.4638,
+      "Touching": 0.1065,
+      "Picking & Putting": 0.3052,
+      "Picking & Returning": 0.1244
+    },
+    "smoothed_action": "Picking & Putting"
+  },
+  {
+    "window_index": 32,
+    "start_frame": 480,
+    "end_frame": 509,
+    "start_time": 32.0,
+    "end_time": 33.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.889,
+    "probabilities": {
+      "Viewing": 0.0541,
+      "Touching": 0.0548,
+      "Picking & Putting": 0.002,
+      "Picking & Returning": 0.889
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 33,
+    "start_frame": 495,
+    "end_frame": 524,
+    "start_time": 33.0,
+    "end_time": 34.933,
+    "predicted_action": "Picking & Returning",
+    "predicted_class_idx": 3,
+    "confidence": 0.893,
+    "probabilities": {
+      "Viewing": 0.0235,
+      "Touching": 0.083,
+      "Picking & Putting": 0.0005,
+      "Picking & Returning": 0.893
+    },
+    "smoothed_action": "Picking & Returning"
+  },
+  {
+    "window_index": 34,
+    "start_frame": 499,
+    "end_frame": 528,
+    "start_time": 33.267,
+    "end_time": 35.2,
+    "predicted_action": "Picking & Putting",
+    "predicted_class_idx": 2,
+    "confidence": 1.0,
+    "probabilities": {
+      "Viewing": 0.0,
+      "Touching": 0.0,
+      "Picking & Putting": 1.0,
+      "Picking & Returning": 0.0
+    },
+    "smoothed_action": "Picking & Returning"
+  }
+]

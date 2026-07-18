@@ -1,0 +1,6 @@
+{
+  "session_id": "demo_rejected",
+  "decision": "REJECTED",
+  "confidence": 0.8667,
+  "reason": "Customer returned the item to the shelf before leaving."
+}

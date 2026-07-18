@@ -1,0 +1,34 @@
+{
+  "ordered_sequence": [
+    "Picking & Putting",
+    "Picking & Returning",
+    "Picking & Putting",
+    "Picking & Returning",
+    "Picking & Putting",
+    "Picking & Returning"
+  ],
+  "nodes": [
+    {
+      "action": "Picking & Putting",
+      "total_duration": 25.799,
+      "occurrences": 3
+    },
+    {
+      "action": "Picking & Returning",
+      "total_duration": 14.066,
+      "occurrences": 3
+    }
+  ],
+  "edges": [
+    {
+      "from": "Picking & Putting",
+      "to": "Picking & Returning",
+      "count": 3
+    },
+    {
+      "from": "Picking & Returning",
+      "to": "Picking & Putting",
+      "count": 2
+    }
+  ]
+}
