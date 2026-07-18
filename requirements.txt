@@ -34,3 +34,8 @@ seaborn>=0.13.0
 # ── Notebooks ─────────────────────────────────────────────────────────────────
 jupyter>=1.0.0
 ipykernel>=6.29.0
+
+# ── API / Frontend Integration ────────────────────────────────────────────────
+fastapi>=0.110.0
+uvicorn>=0.28.0
+python-multipart>=0.0.9
